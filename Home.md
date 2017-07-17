@@ -1,4 +1,4 @@
-Welcome to the OpenStack wiki!
+**Welcome to the OpenStack wiki!**
 Openstack Day - 1
 Keystones
 1. User - 
@@ -12,3 +12,7 @@ Keystones
 4. Token
 5. Tenant/Project
 6. service 
+7. endpoint 
+ * public
+ * private
+ * Admin
