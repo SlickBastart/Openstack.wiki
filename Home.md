@@ -1,6 +1,5 @@
 Welcome to the RackSpaceOpenstack wiki!
-
-RackSpace Openstack Day - 1
+Openstack Day - 1
 
 Keystones
 1. User
