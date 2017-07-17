@@ -11,4 +11,6 @@ Keystones
  * Username
  * Password
 3. Authentication
- * 
+4. Token
+5. Tenant/Project
+6. 
